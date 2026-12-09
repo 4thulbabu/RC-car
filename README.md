@@ -2,6 +2,8 @@
 
 Wi-Fi remote control car built with an **ESP8266 (NodeMCU)**, **MX1508** dual motor driver, and two DC motors. The ESP8266 hosts a web control page over its own Wi-Fi access point.
 
+![RC Car](car-photo.jpg)
+
 ## Features
 
 - ESP8266 creates a Wi-Fi access point (`RC-CAR`)
